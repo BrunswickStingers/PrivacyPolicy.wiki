@@ -87,4 +87,4 @@ We may update this policy from time to time. The "Last updated" date at the top 
 
 If you have questions about this policy, or want to see, correct or delete your information, contact Brunswick Stingers at:
 
-**[YOUR CONTACT EMAIL]**
+**mitchelljfitz@gmail.com**
