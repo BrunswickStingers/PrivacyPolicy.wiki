@@ -167,11 +167,11 @@ Update it from the App Store or Google Play, or from TestFlight if you joined as
 
 ## Your information
 
-To see, correct or delete the information we hold about you, email us at the address above, or delete your own account in the app (see above). Read our [Privacy Policy] for details.
+To see, correct or delete the information we hold about you, email us at the address above, or delete your own account in the app (see above). Read our [Privacy Policy](https://github.com/BrunswickStingers/PrivacyPolicy/wiki/Stingers-Hub-Privacy-Policy) for details.
 
 ## Still need help?
 
-Email **[YOUR CONTACT EMAIL]**. It helps if you tell us:
+Email **mitchelljfitz@gmail.com**. It helps if you tell us:
 - Whether you have an iPhone or Android phone
 - What you were trying to do
 - What happened, including any message on screen
