@@ -12,7 +12,7 @@ Stingers Hub is for Brunswick Stingers players, coaches and committee members. Y
 
 - **Personal PIN.** Each member has their own 6-digit PIN, created by a club admin when they are added to the app. Signing in with it identifies you as that member.
 - **Access levels.** A member's access is Player, Coach or Committee. Coach and Committee members can manage club information in the app, and their announcements are labelled as coming from the Stingers Coaches or the Stingers Committee.
-- **Club PIN.** A shared club PIN also exists, mainly for older versions of the app. People who use it sign in as a "test user", who can choose a player name themselves.
+- **Club PIN.** A shared club PIN also exists, mainly for older versions of the app. People who use it sign in as a "test user", who can choose a player name themselves. A test user does not have an account of their own.
 - **Admin code.** A shared admin code can also give admin powers to a test user.
 
 ## Information we collect
@@ -29,6 +29,8 @@ Stingers Hub is for Brunswick Stingers players, coaches and committee members. Y
 **Information you provide in the app**
 - If you use the club PIN, the player name you choose as "I am" on your device
 - Your availability replies for events (available, maybe or not going), linked to your player name
+- Game scores and the names of opponents, when you add or edit fixtures
+- **Problem reports** you send using the Report feature: the reason you choose, any details you type, what you reported, and your name. They are seen only by the club's coaches and committee.
 - Which club documents (the season handbook, the code of conduct and the player awards) you have marked as read, and whether you have accepted the Code of Conduct, with the date. **This is saved on your phone only. We do not receive a copy.**
 
 **Information created automatically**
@@ -42,10 +44,11 @@ Stingers Hub is for Brunswick Stingers players, coaches and committee members. Y
 - Your contacts, photos, camera or microphone
 - Advertising identifiers or analytics about how you use the app
 
-## Messages in the app
+## Messages and reports
 
 - Coaches and committee can post announcements to the whole club, or to specific squads. Squad messages are shown in the app only to members of those squads (and to admins).
 - The app also sends **automatic personal messages**, for example a welcome when a player is added to a squad. These are shown in the app only to the player they are for.
+- Any member can **report a problem** (for example a News post or a fixture). Coaches and committee receive a notification, review the report, and can remove content or follow up.
 - Messages are stored with the club's other information on our server. They are deleted automatically after about 6 months.
 
 ## How we use information
@@ -53,15 +56,15 @@ Stingers Hub is for Brunswick Stingers players, coaches and committee members. Y
 - To sign you in and keep the app limited to club members
 - To show you schedules, fixtures, scores, squads and club news
 - To record and show who is available for training and tournaments
-- To send notifications about new announcements, squad messages, personal messages and schedule changes
-- To let coaches and committee manage players, squads, events, lineups and announcements
+- To send notifications about new announcements, squad messages, personal messages, schedule changes and (to coaches and committee) reports
+- To let coaches and committee manage players, squads, events, lineups, announcements and reports
 - To keep the app secure, including limiting repeated wrong PIN attempts
 
 We do not sell your information, and we do not use it for advertising.
 
 ## Notifications
 
-If you allow notifications, the app sends a notification token to our server. We use it only to deliver club announcements, squad and personal messages, and schedule updates. Notifications are delivered through Apple's and Google's notification services, and through Expo's push notification service, which passes the message to them. You can turn notifications off at any time in your phone's settings.
+If you allow notifications, the app sends a notification token to our server. We use it only to deliver club announcements, squad and personal messages, schedule updates and (for coaches and committee) report alerts. Notifications are delivered through Apple's and Google's notification services, and through Expo's push notification service, which passes the message to them. You can turn notifications off at any time in your phone's settings.
 
 ## Where information is stored and who handles it
 
@@ -73,7 +76,8 @@ Club data is stored on our server, which runs on Cloudflare (Cloudflare Workers 
 - Players' names, squads, roles and positions are visible to other members.
 - Availability replies are visible to club members and coaches. Members with a personal PIN can only change their own availability.
 - Squad messages are shown to members of those squads and to admins. Personal messages are shown only to the player they are for.
-- Only Coach and Committee members (or people using the admin code) can add or change players, squads, events and announcements, create or reset PINs, and change someone's access level.
+- Problem reports are visible only to coaches and committee.
+- Only Coach and Committee members (or people using the admin code) can add or change players, squads, events and announcements, create or reset PINs, change someone's access level, and review reports.
 - Admins can see whether a player has a PIN, but cannot see the PIN itself.
 
 We do not share your information with anyone outside the club, except the service providers described above, or where the law requires it.
@@ -81,17 +85,27 @@ We do not share your information with anyone outside the club, except the servic
 ## How long we keep information
 
 - Announcements and messages are automatically deleted after about 6 months.
-- Player, event, fixture and attendance records are kept while they are needed to run the club's season. Admins can delete players, events and fixtures at any time. Deleting a player also removes their PIN and their access straight away.
+- Player, event, fixture and attendance records are kept while they are needed to run the club's season. Admins can delete players, events and fixtures at any time.
+- Problem reports are kept so the club can follow up, until an admin removes them.
 - Notification tokens are removed when they stop working, for example when the app is uninstalled.
 - Information stored on your phone (your PIN, the player you chose, your read and accepted status) is removed when you uninstall the app. Choosing **Lock app** in your profile removes your PIN, and any personal sign-in, from the phone.
+
+## Deleting your account
+
+- **In the app:** members who signed in with their own PIN can delete their own account at any time: open your profile, then **Delete my account**, and confirm. This immediately and permanently removes your player profile, your availability replies, your personal messages, your notification tokens and your PIN, and signs you out.
+- **What is kept:** club results, scores and fixtures belong to the club's squads and are not removed. Any problem reports you sent are kept, but your name is replaced with "Former member".
+- **By an admin:** a coach or committee member can also delete a member in the app, which has the same effect.
+- **By request:** you can also ask us to delete your information using the contact details below.
+- **Test users** (club PIN) do not have an account. Choosing **Lock app** removes their sign-in from the phone.
 
 ## Your choices and rights
 
 - You can ask us to see, correct or delete the personal information we hold about you.
+- You can delete your own account in the app, as described above.
 - You can stop notifications in your phone's settings.
 - You can lock the app on your phone at any time from your profile menu.
 - If your PIN is lost or shared by mistake, ask a coach or committee member to create you a new one. The old one stops working immediately.
-- You can leave the app at any time by uninstalling it. To remove your details from the club's records, contact us using the details below.
+- You can report a problem with content or the app from the app itself.
 
 ## Children and young people
 
