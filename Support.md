@@ -1,8 +1,3 @@
-Written for: club members, and the app store reviewers who check your support link.
-
-This replaces your whole support.md, so paste it over the old page. It reflects the app as it is today, including the calendar, personal PINs, squad messages, the Things to do checklist, and accepting the Code of Conduct.
-
-
 # Stingers Hub Support
 
 Need a hand with the Stingers Hub app? Start with the answers below. If you're still stuck, contact us and we'll sort it out.
@@ -43,7 +38,7 @@ Home, Schedule, Fixtures, News and Players. Coaches and committee also have an A
 Your **Things to do** (for new members), your squads with their record and next event, and club-wide numbers. The Players, Upcoming events and Next up cards are buttons that jump to that page.
 
 **What's in the profile menu?**
-Tap the person icon at the top right for the Season handbook, Code of conduct, Player awards and the User guide. **Lock app** is at the bottom.
+Tap the person icon at the top right for the Season handbook, Code of conduct, Player awards, the User guide and **Report a problem**. **Lock app** and **Delete my account** are at the bottom.
 
 ## Training, tournaments and availability
 
@@ -94,6 +89,29 @@ Some posts are only for certain squads, and you only see the ones for your own s
 
 Notifications are only sent for club announcements and schedule updates. Squad messages only reach people in those squads.
 
+## Reporting a problem
+
+**How do I report something?**
+- **A News post:** tap **Report** at the bottom of the post.
+- **A fixture:** tap **Report** under the game.
+- **Anything else:** tap the person icon, then **Report a problem**.
+
+Choose what's wrong, add any details, and tap **Send report**. It goes to the club's coaches and committee, who can remove content and follow up. They'll see your name.
+
+**What happens next?**
+A coach or committee member reviews it. They can delete a post, edit or delete a fixture, or change a member's access. If you need something urgent dealt with, email us as well.
+
+## Deleting your account
+
+**How do I delete my account?**
+Tap the person icon, then **Delete my account** (under Security), read the message and tap **Yes, delete it**. Your player profile, availability replies, personal messages and PIN are removed straight away, and you're signed out. Club results and scores aren't affected. To rejoin later, a coach needs to add you again.
+
+**I only have the club PIN. Do I have an account?**
+No. If you're a test user, there's nothing to delete. Tap **Lock app** to remove the PIN from your phone.
+
+**Can I ask for my information to be deleted another way?**
+Yes. Email us at the address above and we'll remove it. Read our [Privacy Policy](PRIVACY-POLICY-LINK) for details of what's kept.
+
 ## Club documents
 
 **Where do I find the Season handbook, Code of conduct and Player awards?**
@@ -127,6 +145,9 @@ Open **Admin → Squads**. If anyone is missing a PIN, a **Player PINs** card le
 **A player lost their PIN.**
 Go to **Players**, tap **Edit** on that player, and tap **Create a new PIN**. The old one stops working immediately.
 
+**How do I deal with a report?**
+Open **Admin → Reports**. A number shows when some are waiting, and you'll also get a notification. Read each one, then delete a News post, edit or delete a fixture, or change the member's access or PIN under **Players**. Tap **Mark resolved** when you're done.
+
 **I moved a player to a different squad.**
 Open **Players**, tap **Edit**, and change their squads. The change applies straight away, including to past events' "who's coming" lists. For a one-off fill-in, use **Add a player to this event** under **See who's coming** instead of changing their squads.
 
@@ -146,11 +167,11 @@ Update it from the App Store or Google Play, or from TestFlight if you joined as
 
 ## Your information
 
-To see, correct or delete the information we hold about you, email us at the address above. Read our [Privacy Policy](PRIVACY-POLICY-LINK) for details.
+To see, correct or delete the information we hold about you, email us at the address above, or delete your own account in the app (see above). Read our [Privacy Policy] for details.
 
 ## Still need help?
 
-Email **mitchelljfitz@gmail.com**. It helps if you tell us:
+Email **[YOUR CONTACT EMAIL]**. It helps if you tell us:
 - Whether you have an iPhone or Android phone
 - What you were trying to do
 - What happened, including any message on screen
